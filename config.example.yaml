@@ -1,0 +1,19 @@
+# CovGen Configuration
+mapping:
+  dependency_depth: 2
+  exclude_packages:
+    - "org.springframework"
+    - "java.lang"
+  include_packages: []
+
+seeds:
+  overrides:
+    - seed_pattern: "rest/orders/create-order/*"
+      classes:
+        - "com.example.orders.OrderController"
+        - "com.example.orders.OrderService"
+
+llm:
+  model: null  # uses default claude model
+  max_variations: 5
+  timeout: 120

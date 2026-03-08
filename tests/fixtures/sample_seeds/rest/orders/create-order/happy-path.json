@@ -1,0 +1,13 @@
+{
+  "orderId": "ORD-001",
+  "customerId": "CUST-123",
+  "items": [
+    {"productId": "PROD-A", "quantity": 2, "price": 29.99}
+  ],
+  "shippingAddress": {
+    "street": "123 Main St",
+    "city": "Springfield",
+    "state": "IL",
+    "zip": "62704"
+  }
+}
